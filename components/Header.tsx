@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import Logo from "./Logo";
+import Logo from "./logo.png";
 
 const links = [
   { href: "/services", label: "Services" },
@@ -19,7 +19,7 @@ export default function Header() {
     <header className="sticky top-0 z-30 border-b border-indigo-100 bg-paper/80 text-ink backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-3.5">
         <Link href="/" aria-label="Indigo Labs home" onClick={() => setOpen(false)}>
-          <Logo />
+          <img src={Logo.src} alt="Indigo Labs" className="h-8 w-auto" />
         </Link>
         <nav aria-label="Primary" className="hidden items-center gap-1 text-[0.95rem] font-medium md:flex">
           {links.map((l) => (
